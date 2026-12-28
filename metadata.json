@@ -1,6 +1,6 @@
 {
   "name": "Havenmark Estates",
-  "description": "Find a Place That Feels Like Home — Discover exceptional residential properties across Lagos, Nigeria with Havenmark Estates. (Sample demonstration website.)",
+  "description": "Find a Place That Feels Like Home — Discover exceptional residential properties across Austin, Texas with Havenmark Estates.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

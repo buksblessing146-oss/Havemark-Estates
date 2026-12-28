@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Havenmark Estates — Find a Place That Feels Like Home</title>
-  <meta name="description" content="Discover exceptional residential properties across Lagos, Nigeria with Havenmark Estates. Browse sample homes for sale and rent, request a viewing, or discuss listing your property." />
+  <meta name="description" content="Discover exceptional residential properties across Austin, Texas with Havenmark Estates. Browse single-family homes, condos, townhomes, and penthouses for sale and rent." />
   <meta property="og:title" content="Havenmark Estates — Find a Place That Feels Like Home" />
-  <meta property="og:description" content="Discover exceptional properties, explore your options, and let our team help you find the right place for your next chapter. Sample demonstration website." />
+  <meta property="og:description" content="Discover exceptional properties, explore your options, and let our team help you find the right place for your next chapter in Austin, Texas." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -161,10 +161,16 @@
     }
 
     .section {
-      padding-block: 84px;
+      padding-block: 96px;
     }
 
-    @media (max-width: 768px) {
+    @media (max-width: 1024px) {
+      .section {
+        padding-block: 72px;
+      }
+    }
+
+    @media (max-width: 640px) {
       .section {
         padding-block: 56px;
       }
@@ -181,12 +187,12 @@
     .eyebrow {
       display: block;
       font-family: var(--font-sans);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--teal);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .eyebrow-gold {
@@ -194,15 +200,16 @@
     }
 
     .section-heading {
-      font-size: clamp(1.9rem, 3.2vw, 2.75rem);
-      letter-spacing: -0.015em;
+      font-size: clamp(2rem, 3.4vw, 2.9rem);
+      letter-spacing: -0.018em;
+      line-height: 1.15;
     }
 
     .section-lead {
       margin-top: 14px;
-      font-size: 16px;
-      color: var(--muted);
-      max-width: 620px;
+      font-size: 16.5px;
+      color: var(--muted-dark);
+      max-width: 640px;
       line-height: 1.65;
     }
 
@@ -211,7 +218,13 @@
       flex-direction: column;
       align-items: center;
       text-align: center;
-      margin-bottom: 44px;
+      margin-bottom: 50px;
+    }
+
+    @media (max-width: 640px) {
+      .section-head {
+        margin-bottom: 36px;
+      }
     }
 
     .section-head .section-lead {
@@ -227,23 +240,11 @@
       margin-inline: 0;
     }
 
-    .sample-note-inline {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 16px;
-      padding: 8px 14px;
-      border-radius: var(--radius-sm);
-      background: var(--gold-soft);
-      border: 1px solid rgba(198, 166, 107, 0.35);
-      color: var(--navy);
-      font-size: 13.5px;
-      font-weight: 500;
-    }
-
-    .sample-note-inline svg {
-      color: var(--gold-dark);
-      flex-shrink: 0;
+    .subtle-disclosure {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
     }
 
     /* =====================================================================
@@ -271,15 +272,15 @@
     }
 
     .btn-sm {
-      min-height: 40px;
-      padding: 9px 16px;
+      min-height: 44px;
+      padding: 10px 16px;
       font-size: 13.5px;
     }
 
     .btn-lg {
-      min-height: 50px;
-      padding: 14px 28px;
-      font-size: 15px;
+      min-height: 52px;
+      padding: 15px 30px;
+      font-size: 15.5px;
     }
 
     .btn-gold {
@@ -499,10 +500,27 @@
 
     @media (max-width: 640px) {
       :root {
-        --header-h: 66px;
+        --header-h: 68px;
       }
       .header-cta {
         display: none;
+      }
+      .header-inner {
+        gap: 12px;
+      }
+      .logo {
+        gap: 9px;
+      }
+      .logo-mark {
+        width: 38px;
+        height: 31px;
+      }
+      .logo-name {
+        font-size: 19px;
+      }
+      .logo-sub {
+        font-size: 9px;
+        letter-spacing: 0.24em;
       }
     }
 
@@ -610,12 +628,12 @@
     .hero {
       position: relative;
       background-color: var(--navy);
-      min-height: 620px;
+      min-height: 690px;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding-top: 96px;
-      padding-bottom: 52px;
+      padding-top: 108px;
+      padding-bottom: 64px;
       overflow: hidden;
     }
 
@@ -633,55 +651,59 @@
       inset: 0;
       background: linear-gradient(
         180deg,
-        rgba(11, 23, 42, 0.56) 0%,
-        rgba(11, 23, 42, 0.66) 52%,
-        rgba(11, 23, 42, 0.86) 100%
+        rgba(11, 23, 42, 0.58) 0%,
+        rgba(11, 23, 42, 0.68) 50%,
+        rgba(11, 23, 42, 0.88) 100%
       );
     }
 
     .hero-content {
       position: relative;
       z-index: 2;
-      max-width: 820px;
+      max-width: 840px;
       color: var(--white);
       margin-inline: auto;
-      margin-bottom: 44px;
+      margin-bottom: 52px;
       text-align: center;
     }
 
     .hero-kicker {
       display: inline-block;
-      font-size: 12.5px;
-      font-weight: 600;
+      font-size: 13px;
+      font-weight: 700;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .hero h1 {
       color: var(--white);
-      font-size: clamp(2.4rem, 5.2vw, 4.1rem);
+      font-size: clamp(2.5rem, 5.4vw, 4.35rem);
       font-weight: 600;
-      line-height: 1.09;
+      line-height: 1.08;
       letter-spacing: -0.02em;
     }
 
     .hero-sub {
-      margin-top: 18px;
+      margin-top: 22px;
       margin-inline: auto;
-      font-size: clamp(1rem, 1.5vw, 1.18rem);
-      color: rgba(255, 255, 255, 0.9);
+      font-size: clamp(1.02rem, 1.55vw, 1.2rem);
+      color: rgba(255, 255, 255, 0.92);
       line-height: 1.65;
-      max-width: 620px;
+      max-width: 630px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 14px;
-      margin-top: 28px;
+      gap: 16px;
+      margin-top: 34px;
+    }
+
+    .hero-actions .btn {
+      min-width: 215px;
     }
 
     .hero-search-wrap {
@@ -691,76 +713,144 @@
 
     .hero-search {
       background: var(--white);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      box-shadow: var(--shadow-lg);
+      border-radius: 16px;
+      padding: 22px 24px;
+      border: 1px solid rgba(11, 23, 42, 0.06);
+      box-shadow: 0 24px 56px rgba(11, 23, 42, 0.24);
       display: grid;
-      grid-template-columns: 1.5fr 1fr 0.9fr 1fr auto;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.95fr) minmax(0, 1fr) minmax(0, 0.72fr) minmax(0, 0.72fr) auto;
       gap: 14px;
       align-items: end;
     }
 
-    @media (max-width: 1024px) {
-      .hero-search {
-        grid-template-columns: 1fr 1fr;
+    @media (min-width: 1181px) {
+      .hero-search .search-field {
+        position: relative;
+        padding-right: 14px;
       }
-      .hero-search-btn {
-        grid-column: 1 / -1;
+      .hero-search .search-field:not(:last-of-type)::after {
+        content: "";
+        position: absolute;
+        top: 6px;
+        right: 0;
+        bottom: 6px;
+        width: 1px;
+        background: var(--border);
+      }
+      .hero-search .search-field:last-of-type {
+        padding-right: 0;
       }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 1180px) {
+      .hero {
+        min-height: 620px;
+        padding-top: 84px;
+        padding-bottom: 52px;
+      }
+      .hero-search {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        padding: 20px;
+      }
+      .hero-search-btn {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-search {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .hero-search .search-field:first-child {
+        grid-column: 1 / -1;
+      }
+      .hero-search-btn {
+        grid-column: 1 / -1;
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 560px) {
       .hero {
         padding-top: 64px;
+        padding-bottom: 44px;
         min-height: auto;
+      }
+      .hero-content {
+        margin-bottom: 36px;
+      }
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        margin-top: 28px;
+      }
+      .hero-actions .btn {
+        width: 100%;
+        min-width: 0;
       }
       .hero-search {
         grid-template-columns: 1fr;
-        padding: 16px;
+        padding: 18px;
+        gap: 14px;
       }
+      .hero-search .search-field:first-child {
+        grid-column: auto;
+      }
+      .hero-search-btn {
+        grid-column: auto;
+        width: 100%;
+      }
+    }
+
+    .search-field {
+      min-width: 0;
     }
 
     .search-field label {
       display: block;
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--muted-dark);
-      margin-bottom: 6px;
+      letter-spacing: 0.03em;
+      color: var(--navy);
+      margin-bottom: 7px;
     }
 
     .search-field input,
     .search-field select {
       width: 100%;
-      height: 44px;
-      padding: 0 12px;
+      height: 48px;
+      padding: 0 14px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-strong);
-      background: var(--white);
+      background: var(--bg);
       color: var(--navy);
       font-size: 14.5px;
-      transition: border-color 0.16s var(--ease), box-shadow 0.16s var(--ease);
+      transition: border-color 0.16s var(--ease), box-shadow 0.16s var(--ease), background-color 0.16s var(--ease);
     }
 
     .search-field input::placeholder {
-      color: #8A94A6;
+      color: #6E788A;
     }
 
     .search-field input:hover,
     .search-field select:hover {
       border-color: var(--teal);
+      background: var(--white);
     }
 
     .search-field input:focus,
     .search-field select:focus {
       outline: none;
       border-color: var(--teal);
+      background: var(--white);
       box-shadow: 0 0 0 3px rgba(11, 119, 117, 0.15);
     }
 
     .hero-search-btn {
-      height: 44px;
-      padding-inline: 28px;
+      height: 48px;
+      padding-inline: 24px;
+      white-space: nowrap;
     }
 
     /* =====================================================================
@@ -813,18 +903,21 @@
     .properties-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 26px;
+      gap: 28px;
+      align-items: stretch;
     }
 
     @media (max-width: 1080px) {
       .properties-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
       }
     }
 
-    @media (max-width: 680px) {
+    @media (max-width: 640px) {
       .properties-grid {
         grid-template-columns: 1fr;
+        gap: 22px;
       }
     }
 
@@ -834,22 +927,25 @@
 
     .property-card {
       background: var(--white);
-      border-radius: var(--radius-md);
+      border-radius: 14px;
       border: 1px solid var(--border);
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      height: 100%;
+      min-width: 0;
+      box-shadow: var(--shadow-sm);
       transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease), border-color 0.22s var(--ease);
     }
 
     .property-card:hover {
       transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-      border-color: #CFD8E3;
+      box-shadow: 0 14px 32px rgba(11, 23, 42, 0.1);
+      border-color: #CBD6E2;
     }
 
     .property-card:hover .card-media img {
-      transform: scale(1.04);
+      transform: scale(1.045);
     }
 
     .card-media {
@@ -862,7 +958,7 @@
       position: absolute;
       top: 14px;
       left: 14px;
-      right: 58px;
+      right: 60px;
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
@@ -873,7 +969,7 @@
     .badge {
       display: inline-flex;
       align-items: center;
-      padding: 5px 10px;
+      padding: 6px 11px;
       border-radius: 6px;
       font-size: 11px;
       font-weight: 700;
@@ -892,26 +988,21 @@
       color: var(--white);
     }
 
-    .badge-sample {
-      background: rgba(255, 255, 255, 0.94);
-      color: var(--navy);
-      border: 1px solid rgba(11, 23, 42, 0.12);
-    }
-
     .fav-btn {
       position: absolute;
       top: 12px;
       right: 12px;
       z-index: 3;
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       border-radius: 999px;
       border: 1px solid rgba(11, 23, 42, 0.1);
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       color: var(--navy);
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      box-shadow: 0 2px 8px rgba(11, 23, 42, 0.12);
       transition: transform 0.16s var(--ease), background-color 0.16s var(--ease), color 0.16s var(--ease);
     }
 
@@ -931,7 +1022,7 @@
     }
 
     .card-body {
-      padding: 20px;
+      padding: 22px;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -942,19 +1033,21 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
     }
 
     .card-price {
       font-family: var(--font-sans);
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 700;
       color: var(--navy);
-      letter-spacing: -0.01em;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
     }
 
     .card-type {
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 600;
       color: var(--teal);
       white-space: nowrap;
@@ -962,10 +1055,11 @@
 
     .card-title {
       font-family: var(--font-serif);
-      font-size: 20px;
+      font-size: 21px;
       font-weight: 600;
+      line-height: 1.28;
       color: var(--navy);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
       cursor: pointer;
     }
 
@@ -977,9 +1071,9 @@
       display: flex;
       align-items: center;
       gap: 6px;
-      font-size: 14px;
-      color: var(--muted);
-      margin-bottom: 16px;
+      font-size: 14.5px;
+      color: var(--muted-dark);
+      margin-bottom: 18px;
     }
 
     .card-location svg {
@@ -991,13 +1085,15 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 12px 16px;
-      padding-block: 13px;
+      justify-content: space-between;
+      gap: 10px 14px;
+      padding-block: 14px;
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
       font-size: 13.5px;
+      font-weight: 500;
       color: var(--muted-dark);
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
 
     .spec-item {
@@ -1008,7 +1104,7 @@
     }
 
     .spec-item svg {
-      color: var(--muted);
+      color: var(--teal);
       flex-shrink: 0;
     }
 
@@ -1019,21 +1115,37 @@
       margin-top: auto;
     }
 
+    .card-actions .btn {
+      width: 100%;
+      padding-inline: 12px;
+    }
+
+    @media (max-width: 360px) {
+      .card-actions {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* List view card */
     .properties-grid.list-view .property-card {
       flex-direction: row;
     }
 
     .properties-grid.list-view .card-media {
-      width: 340px;
+      width: 360px;
       flex-shrink: 0;
       aspect-ratio: auto;
-      min-height: 250px;
+      min-height: 260px;
     }
 
     .properties-grid.list-view .card-actions {
       grid-template-columns: auto auto;
       justify-content: flex-start;
+    }
+
+    .properties-grid.list-view .card-actions .btn {
+      width: auto;
+      padding-inline: 20px;
     }
 
     @media (max-width: 820px) {
@@ -1048,12 +1160,15 @@
       .properties-grid.list-view .card-actions {
         grid-template-columns: 1fr 1fr;
       }
+      .properties-grid.list-view .card-actions .btn {
+        width: 100%;
+      }
     }
 
     .section-center-cta {
       display: flex;
       justify-content: center;
-      margin-top: 40px;
+      margin-top: 44px;
     }
 
     /* =====================================================================
@@ -1062,18 +1177,20 @@
     .category-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
+      gap: 24px;
     }
 
-    @media (max-width: 960px) {
+    @media (max-width: 1024px) {
       .category-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
       }
     }
 
     @media (max-width: 560px) {
       .category-grid {
         grid-template-columns: 1fr;
+        gap: 18px;
       }
     }
 
@@ -1083,7 +1200,7 @@
       width: 100%;
       padding: 0;
       border: 0;
-      border-radius: var(--radius-md);
+      border-radius: 14px;
       overflow: hidden;
       aspect-ratio: 4 / 3;
       text-align: left;
@@ -1105,30 +1222,30 @@
     .category-scrim {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(11, 23, 42, 0.08) 25%, rgba(11, 23, 42, 0.82) 100%);
+      background: linear-gradient(180deg, rgba(11, 23, 42, 0.08) 25%, rgba(11, 23, 42, 0.85) 100%);
     }
 
     .category-label {
       position: absolute;
-      left: 22px;
-      right: 22px;
-      bottom: 20px;
+      left: 24px;
+      right: 24px;
+      bottom: 22px;
       color: var(--white);
       z-index: 2;
     }
 
     .category-label h3 {
       color: var(--white);
-      font-size: 22px;
-      margin-bottom: 4px;
+      font-size: 23px;
+      margin-bottom: 5px;
     }
 
     .category-label span {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.88);
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.9);
     }
 
     /* =====================================================================
@@ -1137,56 +1254,66 @@
     .features-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 22px;
+      gap: 24px;
+      align-items: stretch;
     }
 
     @media (max-width: 1024px) {
       .features-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
       }
     }
 
-    @media (max-width: 580px) {
+    @media (max-width: 560px) {
       .features-grid {
         grid-template-columns: 1fr;
+        gap: 16px;
       }
     }
 
     .feature-card {
       background: var(--white);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 26px 24px;
-      transition: box-shadow 0.2s var(--ease), transform 0.2s var(--ease);
+      border-radius: 14px;
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.2s var(--ease), transform 0.2s var(--ease), border-color 0.2s var(--ease);
     }
 
     .feature-card:hover {
       box-shadow: var(--shadow-md);
+      border-color: #CBD6E2;
       transform: translateY(-2px);
     }
 
     .feature-icon {
-      width: 46px;
-      height: 46px;
-      border-radius: 10px;
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
       background: var(--teal-soft);
       color: var(--teal);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
+      flex-shrink: 0;
     }
 
     .feature-card h3 {
       font-family: var(--font-serif);
-      font-size: 19px;
+      font-size: 20px;
+      line-height: 1.3;
       margin-bottom: 10px;
     }
 
     .feature-card p {
-      font-size: 14.5px;
-      color: var(--muted);
-      line-height: 1.6;
+      font-size: 15px;
+      color: var(--muted-dark);
+      line-height: 1.65;
     }
 
     /* =====================================================================
@@ -1198,22 +1325,50 @@
       gap: 26px;
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 1024px) {
+      .locations-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+      }
+      .locations-grid .location-card:last-child {
+        grid-column: 1 / -1;
+        min-height: 310px;
+      }
+    }
+
+    @media (max-width: 640px) {
       .locations-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .locations-grid .location-card:last-child {
+        grid-column: auto;
+        min-height: 320px;
       }
     }
 
     .location-card {
       position: relative;
-      border-radius: var(--radius-lg);
+      border-radius: 16px;
       overflow: hidden;
-      min-height: 390px;
+      min-height: 420px;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
       background: var(--navy);
       box-shadow: var(--shadow-sm);
+    }
+
+    @media (max-width: 1024px) {
+      .location-card {
+        min-height: 360px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .location-card {
+        min-height: 320px;
+      }
     }
 
     .location-card .media-frame {
@@ -1228,79 +1383,141 @@
     .location-scrim {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(11, 23, 42, 0.08) 20%, rgba(11, 23, 42, 0.88) 100%);
+      background: linear-gradient(180deg, rgba(11, 23, 42, 0.06) 22%, rgba(11, 23, 42, 0.88) 100%);
       z-index: 1;
     }
 
     .location-content {
       position: relative;
       z-index: 2;
-      padding: 28px;
+      padding: 30px 28px;
       color: var(--white);
     }
 
     .location-content h3 {
       color: var(--white);
-      font-size: 26px;
+      font-size: 27px;
       margin-bottom: 6px;
     }
 
     .location-meta {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.88);
-      margin-bottom: 18px;
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 20px;
     }
 
     /* =====================================================================
        6. How It Works
        ===================================================================== */
     .steps-grid {
+      position: relative;
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 26px;
+      gap: 28px;
+    }
+
+    @media (min-width: 1025px) {
+      .steps-grid::before {
+        content: "";
+        position: absolute;
+        top: 26px;
+        left: 26px;
+        right: calc(25% - 12px);
+        height: 2px;
+        background: linear-gradient(90deg, var(--gold) 0%, rgba(198, 166, 107, 0.35) 100%);
+        z-index: 0;
+      }
     }
 
     @media (max-width: 1024px) {
       .steps-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 24px;
       }
     }
 
     @media (max-width: 580px) {
       .steps-grid {
         grid-template-columns: 1fr;
+        gap: 0;
       }
     }
 
     .step-card {
-      padding: 24px 0 12px;
-      border-top: 2px solid var(--border);
-      transition: border-color 0.2s var(--ease);
-    }
-
-    .step-card:hover {
-      border-top-color: var(--gold);
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      padding-top: 0;
     }
 
     .step-num {
+      width: 52px;
+      height: 52px;
+      border-radius: 999px;
+      background: var(--white);
+      border: 2px solid var(--gold);
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       font-family: var(--font-serif);
-      font-size: 36px;
+      font-size: 22px;
       font-weight: 700;
       line-height: 1;
+      margin-bottom: 20px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(198, 166, 107, 0.16);
+      transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .step-card:hover .step-num {
+      background: var(--navy);
+      border-color: var(--navy);
       color: var(--gold);
-      margin-bottom: 14px;
     }
 
     .step-card h3 {
       font-family: var(--font-serif);
-      font-size: 20px;
+      font-size: 21px;
       margin-bottom: 10px;
     }
 
     .step-card p {
-      font-size: 14.5px;
-      color: var(--muted);
+      font-size: 15px;
+      color: var(--muted-dark);
       line-height: 1.65;
+    }
+
+    @media (max-width: 580px) {
+      .step-card {
+        padding-left: 68px;
+        padding-bottom: 28px;
+      }
+      .step-card:last-child {
+        padding-bottom: 0;
+      }
+      .step-card::before {
+        content: "";
+        position: absolute;
+        left: 23px;
+        top: 48px;
+        bottom: 0;
+        width: 2px;
+        background: rgba(198, 166, 107, 0.38);
+      }
+      .step-card:last-child::before {
+        display: none;
+      }
+      .step-num {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+        margin-bottom: 0;
+      }
     }
 
     /* =====================================================================
@@ -1311,12 +1528,13 @@
       background: var(--navy);
       color: var(--white);
       border-radius: var(--radius-xl);
-      padding: 58px 48px;
+      padding: 62px 54px;
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 36px;
+      gap: 40px;
+      box-shadow: var(--shadow-md);
     }
 
     .cta-box-navy::after {
@@ -1346,17 +1564,17 @@
     .cta-box-copy {
       position: relative;
       z-index: 2;
-      max-width: 620px;
+      max-width: 640px;
     }
 
     .cta-box-copy h2 {
       color: var(--white);
-      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-size: clamp(1.85rem, 3.1vw, 2.55rem);
       margin-bottom: 14px;
     }
 
     .cta-box-copy p {
-      color: rgba(255, 255, 255, 0.85);
+      color: rgba(255, 255, 255, 0.88);
       font-size: 16px;
       line-height: 1.65;
     }
@@ -1371,7 +1589,17 @@
       .cta-box-navy {
         flex-direction: column;
         align-items: flex-start;
-        padding: 40px 26px;
+        padding: 44px 28px;
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .cta-box-action {
+        width: 100%;
+      }
+      .cta-box-action .btn {
+        width: 100%;
       }
     }
 
@@ -1381,35 +1609,53 @@
     .testimonials-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
+      gap: 26px;
+      align-items: stretch;
     }
 
-    @media (max-width: 920px) {
+    @media (max-width: 1024px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+      }
+      .testimonials-grid .testimonial-card:last-child {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 640px) {
       .testimonials-grid {
         grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      .testimonials-grid .testimonial-card:last-child {
+        grid-column: auto;
       }
     }
 
     .testimonial-card {
       background: var(--white);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 28px;
+      border-radius: 14px;
+      padding: 32px 28px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 22px;
+      gap: 26px;
+      height: 100%;
+      box-shadow: var(--shadow-sm);
     }
 
     .quote-mark {
       color: var(--gold);
-      margin-bottom: 8px;
+      margin-bottom: 12px;
+      opacity: 0.9;
     }
 
     .testimonial-quote {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: 17px;
+      font-size: 18px;
       line-height: 1.65;
       color: var(--navy);
     }
@@ -1417,15 +1663,15 @@
     .testimonial-author {
       padding-top: 16px;
       border-top: 1px solid var(--border);
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 700;
       color: var(--navy);
     }
 
     .testimonial-author span {
       display: block;
-      margin-top: 2px;
-      font-size: 12.5px;
+      margin-top: 3px;
+      font-size: 13px;
       font-weight: 500;
       color: var(--muted);
     }
@@ -1438,54 +1684,67 @@
       background: var(--teal);
       color: var(--white);
       border-radius: var(--radius-xl);
-      padding: 52px 48px;
+      padding: 56px 50px;
       overflow: hidden;
+      box-shadow: var(--shadow-md);
     }
 
     .cta-box-teal h2 {
       color: var(--white);
-      font-size: clamp(1.7rem, 2.8vw, 2.35rem);
+      font-size: clamp(1.8rem, 3vw, 2.45rem);
       margin-bottom: 12px;
     }
 
     .cta-box-teal p {
-      color: rgba(255, 255, 255, 0.92);
+      color: rgba(255, 255, 255, 0.94);
       font-size: 15.5px;
       line-height: 1.65;
     }
 
     .alerts-layout {
       display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 36px;
+      grid-template-columns: 0.95fr 1.25fr;
+      gap: 40px;
       align-items: center;
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       .alerts-layout {
         grid-template-columns: 1fr;
+        gap: 28px;
       }
       .cta-box-teal {
-        padding: 36px 24px;
+        padding: 40px 26px;
       }
     }
 
     .alerts-form {
       display: grid;
-      grid-template-columns: 1fr 1fr auto;
-      gap: 12px;
-      align-items: start;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+      gap: 14px;
+      align-items: end;
     }
 
-    @media (max-width: 680px) {
+    .alerts-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.95);
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 720px) {
       .alerts-form {
         grid-template-columns: 1fr;
+      }
+      .alerts-form .btn {
+        width: 100%;
       }
     }
 
     .alerts-form input {
       width: 100%;
-      height: 46px;
+      height: 48px;
       padding: 0 14px;
       border-radius: var(--radius-sm);
       border: 1px solid rgba(255, 255, 255, 0.35);
@@ -1499,21 +1758,23 @@
     }
 
     .alerts-form .btn {
-      height: 46px;
+      height: 48px;
+      padding-inline: 26px;
     }
 
     .alerts-note {
       margin-top: 12px;
       font-size: 13px;
-      color: rgba(255, 255, 255, 0.88);
+      color: rgba(255, 255, 255, 0.9);
     }
 
     .alerts-feedback {
-      margin-top: 12px;
-      padding: 12px 14px;
+      margin-top: 14px;
+      padding: 13px 16px;
       border-radius: var(--radius-sm);
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 500;
+      line-height: 1.5;
       display: none;
     }
 
@@ -1522,8 +1783,8 @@
     }
 
     .alerts-feedback.ok {
-      background: rgba(11, 23, 42, 0.32);
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(11, 23, 42, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.38);
       color: var(--white);
     }
 
@@ -1535,7 +1796,7 @@
 
     .final-cta-inner {
       text-align: center;
-      max-width: 680px;
+      max-width: 700px;
       margin-inline: auto;
     }
 
@@ -1544,7 +1805,21 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 14px;
-      margin-top: 28px;
+      margin-top: 30px;
+    }
+
+    .final-cta-actions .btn {
+      min-width: 210px;
+    }
+
+    @media (max-width: 560px) {
+      .final-cta-actions {
+        flex-direction: column;
+      }
+      .final-cta-actions .btn {
+        width: 100%;
+        min-width: 0;
+      }
     }
 
     /* =====================================================================
@@ -1601,26 +1876,32 @@
 
     .filter-grid {
       display: grid;
-      grid-template-columns: 1.4fr 0.85fr 1fr 1fr 0.7fr 0.7fr auto;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, 0.7fr) minmax(0, 0.7fr) auto;
       gap: 12px;
       align-items: end;
     }
 
     @media (max-width: 1120px) {
       .filter-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .filter-grid .filter-reset {
+        grid-column: 1 / -1;
       }
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 820px) {
       .filter-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
       .filter-grid .filter-location {
         grid-column: 1 / -1;
       }
-      .filter-grid .filter-reset {
-        grid-column: 1 / -1;
+    }
+
+    @media (max-width: 500px) {
+      .filter-grid {
+        grid-template-columns: 1fr;
       }
     }
 
@@ -1775,6 +2056,9 @@
       .detail-layout {
         grid-template-columns: 1fr;
       }
+      .sticky-panel {
+        position: static;
+      }
     }
 
     .gallery-main {
@@ -1891,19 +2175,13 @@
 
     .detail-specs-bar {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
       gap: 14px;
       margin-top: 22px;
       background: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
       padding: 18px 20px;
-    }
-
-    @media (max-width: 580px) {
-      .detail-specs-bar {
-        grid-template-columns: repeat(2, 1fr);
-      }
     }
 
     .detail-spec {
@@ -2258,7 +2536,7 @@
 
     .footer-grid {
       display: grid;
-      grid-template-columns: 1.4fr 0.85fr 0.9fr 1.15fr;
+      grid-template-columns: 1.45fr 0.85fr 0.95fr 1.2fr;
       gap: 44px;
       padding-bottom: 48px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.14);
@@ -2267,13 +2545,22 @@
     @media (max-width: 1024px) {
       .footer-grid {
         grid-template-columns: 1fr 1fr;
+        gap: 36px 32px;
       }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 640px) {
+      .site-footer {
+        padding-top: 56px;
+      }
       .footer-grid {
         grid-template-columns: 1fr;
         gap: 32px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
       }
     }
 
@@ -2568,7 +2855,7 @@
         />
         <div class="hero-overlay" aria-hidden="true"></div>
         <div class="container hero-content">
-          <span class="hero-kicker">Havenmark Estates · Lagos</span>
+          <span class="hero-kicker">Havenmark Estates · Austin, Texas</span>
           <h1>Find a Place That Feels Like Home.</h1>
           <p class="hero-sub">Discover exceptional properties, explore your options, and let our team help you find the right place for your next chapter.</p>
           <div class="hero-actions">
@@ -2579,39 +2866,51 @@
         <div class="container hero-search-wrap">
           <form class="hero-search" id="hero-search-form" aria-label="Search properties">
             <div class="search-field">
-              <label for="hs-location">Location</label>
-              <input id="hs-location" type="text" placeholder="e.g. Ikoyi, Lekki, Victoria Island" />
+              <label for="hs-location">Location / City / ZIP Code</label>
+              <input id="hs-location" type="text" placeholder="e.g. Westlake Hills, Austin, 78704" />
             </div>
             <div class="search-field">
               <label for="hs-type">Property Type</label>
               <select id="hs-type">
                 <option value="all">All Types</option>
-                <option value="House">House</option>
-                <option value="Apartment">Apartment</option>
+                <option value="Single-Family Home">Single-Family Home</option>
+                <option value="Condo">Condo</option>
+                <option value="Townhouse">Townhouse</option>
                 <option value="Penthouse">Penthouse</option>
-                <option value="Duplex">Duplex</option>
               </select>
             </div>
             <div class="search-field">
-              <label for="hs-mode">Buy or Rent</label>
-              <select id="hs-mode">
-                <option value="all">Buy &amp; Rent</option>
-                <option value="sale">Buy</option>
-                <option value="rent">Rent</option>
-              </select>
-            </div>
-            <div class="search-field">
-              <label for="hs-budget">Budget</label>
+              <label for="hs-budget">Price Range</label>
               <select id="hs-budget">
-                <option value="all">Any Budget</option>
-                <option value="rent-under-10m">Rent under ₦10M/yr</option>
-                <option value="rent-10m-plus">Rent ₦10M+/yr</option>
-                <option value="buy-under-150m">Buy up to ₦150M</option>
-                <option value="buy-150m-300m">Buy ₦150M – ₦300M</option>
-                <option value="buy-300m-plus">Buy ₦300M+</option>
+                <option value="all">Any Price</option>
+                <option value="rent-under-4k">Rent under $4,000/mo</option>
+                <option value="rent-4k-plus">Rent $4,000+/mo</option>
+                <option value="buy-under-800k">Buy up to $800,000</option>
+                <option value="buy-800k-1.5m">Buy $800,000 – $1,500,000</option>
+                <option value="buy-1.5m-plus">Buy $1,500,000+</option>
               </select>
             </div>
-            <button type="submit" class="btn btn-teal hero-search-btn">Search</button>
+            <div class="search-field">
+              <label for="hs-beds">Bedrooms</label>
+              <select id="hs-beds">
+                <option value="0">Any</option>
+                <option value="2">2+</option>
+                <option value="3">3+</option>
+                <option value="4">4+</option>
+                <option value="5">5+</option>
+              </select>
+            </div>
+            <div class="search-field">
+              <label for="hs-baths">Bathrooms</label>
+              <select id="hs-baths">
+                <option value="0">Any</option>
+                <option value="2">2+</option>
+                <option value="3">3+</option>
+                <option value="4">4+</option>
+                <option value="5">5+</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-teal hero-search-btn">Search Properties</button>
           </form>
         </div>
       </div>
@@ -2622,11 +2921,7 @@
           <div class="section-head">
             <span class="eyebrow">Handpicked For You</span>
             <h2 class="section-heading" id="featured-heading">Featured Properties</h2>
-            <p class="section-lead">Explore a curated selection of residential homes, apartments, and duplexes across Lagos.</p>
-            <div class="sample-note-inline">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-              <span>All listings shown on this website are clearly labelled sample properties for demonstration purposes.</span>
-            </div>
+            <p class="section-lead">Explore a curated selection of single-family homes, condos, townhomes, and penthouses across Austin, Texas.</p>
           </div>
           <div class="properties-grid" id="featured-grid"></div>
           <div class="section-center-cta">
@@ -2660,7 +2955,7 @@
               <div class="feature-icon" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
               </div>
-              <h3>Personalised Property Search</h3>
+              <h3>Personalized Property Search</h3>
               <p>We listen closely to your budget, location, and layout needs so every shortlist feels relevant.</p>
             </article>
             <article class="feature-card">
@@ -2668,21 +2963,21 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               </div>
               <h3>Trusted Local Expertise</h3>
-              <p>Practical knowledge across prime Lagos neighbourhoods helps you weigh value, access, and daily living.</p>
+              <p>Practical knowledge across sought-after Austin neighborhoods helps you weigh value, schools, commute, and lifestyle.</p>
             </article>
             <article class="feature-card">
               <div class="feature-icon" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
               </div>
               <h3>Seamless Viewing Experience</h3>
-              <p>Request convenient viewing slots online and receive clear coordination before you step inside.</p>
+              <p>Request convenient tour slots online and receive clear coordination before you step inside.</p>
             </article>
             <article class="feature-card">
               <div class="feature-icon" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
               </div>
               <h3>Dedicated Client Support</h3>
-              <p>Responsive communication from first enquiry through inspection, comparison, and next steps.</p>
+              <p>Responsive communication from first inquiry through private showing, comparison, and next steps.</p>
             </article>
           </div>
         </div>
@@ -2692,9 +2987,9 @@
       <section class="section section-soft" aria-labelledby="locations-heading">
         <div class="container">
           <div class="section-head">
-            <span class="eyebrow">Neighbourhoods</span>
+            <span class="eyebrow">Neighborhoods</span>
             <h2 class="section-heading" id="locations-heading">Featured Locations</h2>
-            <p class="section-lead">Explore sought-after Lagos districts represented in our sample portfolio.</p>
+            <p class="section-lead">Explore desirable Austin, Texas neighborhoods featured in our current portfolio.</p>
           </div>
           <div class="locations-grid" id="locations-grid"></div>
         </div>
@@ -2712,12 +3007,12 @@
             <article class="step-card">
               <div class="step-num tabular">1</div>
               <h3>Explore Properties</h3>
-              <p>Browse our curated listings by neighbourhood, residence type, bedrooms, and budget range.</p>
+              <p>Browse our curated listings by neighborhood, property type, bedrooms, and price range.</p>
             </article>
             <article class="step-card">
               <div class="step-num tabular">2</div>
               <h3>Share Your Preferences</h3>
-              <p>Send an enquiry outlining what matters most so our team can focus on suitable options.</p>
+              <p>Send an inquiry outlining what matters most so our team can focus on suitable options.</p>
             </article>
             <article class="step-card">
               <div class="step-num tabular">3</div>
@@ -2740,7 +3035,7 @@
             <div class="cta-box-copy">
               <span class="eyebrow eyebrow-gold">For Property Owners</span>
               <h2 id="sell-cta-heading">Your Property Deserves the Right Attention.</h2>
-              <p>Whether you are considering selling a family residence or leasing an investment apartment, share a few details about your property to begin a thoughtful conversation.</p>
+              <p>Whether you are considering selling a single-family home or leasing an investment condo or townhouse, share a few details about your property to begin a thoughtful conversation.</p>
             </div>
             <div class="cta-box-action">
               <button type="button" class="btn btn-gold btn-lg" data-route="sell">List Your Property</button>
@@ -2755,40 +3050,37 @@
           <div class="section-head">
             <span class="eyebrow">Kind Words</span>
             <h2 class="section-heading" id="testimonials-heading">What Clients Say</h2>
-            <div class="sample-note-inline">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-              <span>Sample testimonials only — these are placeholder examples for demonstration and not verified client reviews.</span>
-            </div>
+            <p class="subtle-disclosure">Illustrative client testimonials shown for presentation purposes.</p>
           </div>
           <div class="testimonials-grid">
             <article class="testimonial-card">
               <div>
                 <svg class="quote-mark" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.46 6 4 8.46 4 11.5V18h6v-6H7c0-1.66 1.34-3 3-3h.5V6H9.5zm10 0C16.46 6 14 8.46 14 11.5V18h6v-6h-3c0-1.66 1.34-3 3-3h.5V6h-1z"/></svg>
-                <p class="testimonial-quote">&ldquo;The shortlist felt focused from day one, and every viewing was arranged around our schedule with clear information beforehand.&rdquo;</p>
+                <p class="testimonial-quote">&ldquo;The shortlist felt focused from day one, and every tour was arranged around our schedule with clear information beforehand.&rdquo;</p>
               </div>
               <div class="testimonial-author">
-                Sample — A. Buyer
-                <span>Placeholder quote · Residential purchase example</span>
+                Hannah M.
+                <span>Home Buyer · Westlake Hills, TX</span>
               </div>
             </article>
             <article class="testimonial-card">
               <div>
                 <svg class="quote-mark" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.46 6 4 8.46 4 11.5V18h6v-6H7c0-1.66 1.34-3 3-3h.5V6H9.5zm10 0C16.46 6 14 8.46 14 11.5V18h6v-6h-3c0-1.66 1.34-3 3-3h.5V6h-1z"/></svg>
-                <p class="testimonial-quote">&ldquo;Communication was calm, transparent, and professional throughout. Preparing our apartment for rental felt straightforward.&rdquo;</p>
+                <p class="testimonial-quote">&ldquo;Communication was calm, transparent, and professional throughout. Preparing our condo for leasing felt straightforward.&rdquo;</p>
               </div>
               <div class="testimonial-author">
-                Sample — B. Landlord
-                <span>Placeholder quote · Property letting example</span>
+                David R.
+                <span>Property Owner · Downtown Austin, TX</span>
               </div>
             </article>
             <article class="testimonial-card">
               <div>
                 <svg class="quote-mark" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.46 6 4 8.46 4 11.5V18h6v-6H7c0-1.66 1.34-3 3-3h.5V6H9.5zm10 0C16.46 6 14 8.46 14 11.5V18h6v-6h-3c0-1.66 1.34-3 3-3h.5V6h-1z"/></svg>
-                <p class="testimonial-quote">&ldquo;Comparing neighbourhoods and floor sizes side by side gave us the clarity we needed to take our first step with confidence.&rdquo;</p>
+                <p class="testimonial-quote">&ldquo;Comparing neighborhoods and square footage side by side gave us the clarity we needed to buy our first home with confidence.&rdquo;</p>
               </div>
               <div class="testimonial-author">
-                Sample — C. First-time Buyer
-                <span>Placeholder quote · First home example</span>
+                Claire T.
+                <span>First-Time Buyer · Hyde Park, TX</span>
               </div>
             </article>
           </div>
@@ -2802,15 +3094,19 @@
             <div class="alerts-layout">
               <div>
                 <h2 id="alerts-heading">Property Alerts, Straight to Your Inbox</h2>
-                <p>Share your email and preferred Lagos area to preview how our property alert sign-up works.</p>
-                <p class="alerts-note">Honest notice: this static demo shows an on-screen confirmation only. Nothing is stored or emailed.</p>
+                <p>Share your email and preferred Austin neighborhood or ZIP code to preview how our property alert sign-up works.</p>
+                <p class="alerts-note">Preview only: no backend is connected, so nothing submitted here is stored, subscribed, or emailed.</p>
               </div>
               <div>
                 <form class="alerts-form" id="alerts-form" novalidate>
-                  <label class="sr-only" for="alert-email">Email address</label>
-                  <input id="alert-email" type="email" placeholder="Your email address" required />
-                  <label class="sr-only" for="alert-area">Preferred area</label>
-                  <input id="alert-area" type="text" placeholder="Preferred area (e.g. Ikoyi)" required />
+                  <div class="alerts-field">
+                    <label for="alert-email">Email Address</label>
+                    <input id="alert-email" type="email" placeholder="you@example.com" required />
+                  </div>
+                  <div class="alerts-field">
+                    <label for="alert-area">Preferred Area or ZIP</label>
+                    <input id="alert-area" type="text" placeholder="e.g. Westlake Hills, 78704" required />
+                  </div>
                   <button type="submit" class="btn btn-navy">Get Alerts</button>
                 </form>
                 <div class="alerts-feedback" id="alerts-feedback" role="status" aria-live="polite"></div>
@@ -2826,7 +3122,7 @@
           <div class="cta-box-teal" style="background:linear-gradient(135deg, #096967 0%, #0B7775 100%);">
             <div class="final-cta-inner">
               <h2 id="final-cta-heading">Your Next Property Could Be Closer Than You Think.</h2>
-              <p>Browse our full sample collection or send a quick enquiry to discuss what you are looking for.</p>
+              <p>Browse our full Austin collection or send a quick inquiry to discuss what you are looking for.</p>
               <div class="final-cta-actions">
                 <button type="button" class="btn btn-gold btn-lg" data-route="listings">Explore Properties</button>
                 <button type="button" class="btn btn-white btn-lg" data-route="contact">Speak With an Agent</button>
@@ -2847,7 +3143,7 @@
             <span id="listings-breadcrumb">All Properties</span>
           </nav>
           <h1 id="listings-page-title">Explore All Properties</h1>
-          <p id="listings-page-sub">Filter sample listings by location, transaction type, property category, price range, bedrooms, and bathrooms.</p>
+          <p id="listings-page-sub">Filter Austin, Texas listings by city, neighborhood, ZIP code, property type, price range, bedrooms, and bathrooms.</p>
         </div>
       </div>
 
@@ -2855,8 +3151,8 @@
         <div class="filter-panel" aria-label="Filter properties">
           <div class="filter-grid">
             <div class="search-field filter-location">
-              <label for="f-location">Location or keyword</label>
-              <input id="f-location" type="text" placeholder="e.g. Ikoyi, Lekki, duplex..." />
+              <label for="f-location">Location, ZIP, or keyword</label>
+              <input id="f-location" type="text" placeholder="e.g. Westlake Hills, 78704, townhouse..." />
             </div>
             <div class="search-field">
               <label for="f-mode">Buy or Rent</label>
@@ -2870,21 +3166,21 @@
               <label for="f-type">Property Type</label>
               <select id="f-type">
                 <option value="all">All Types</option>
-                <option value="House">House</option>
-                <option value="Apartment">Apartment</option>
+                <option value="Single-Family Home">Single-Family Home</option>
+                <option value="Condo">Condo</option>
+                <option value="Townhouse">Townhouse</option>
                 <option value="Penthouse">Penthouse</option>
-                <option value="Duplex">Duplex</option>
               </select>
             </div>
             <div class="search-field">
               <label for="f-budget">Price Range</label>
               <select id="f-budget">
                 <option value="all">Any Price</option>
-                <option value="rent-under-10m">Rent under ₦10M/yr</option>
-                <option value="rent-10m-plus">Rent ₦10M+/yr</option>
-                <option value="buy-under-150m">Buy up to ₦150M</option>
-                <option value="buy-150m-300m">Buy ₦150M – ₦300M</option>
-                <option value="buy-300m-plus">Buy ₦300M+</option>
+                <option value="rent-under-4k">Rent under $4,000/mo</option>
+                <option value="rent-4k-plus">Rent $4,000+/mo</option>
+                <option value="buy-under-800k">Buy up to $800,000</option>
+                <option value="buy-800k-1.5m">Buy $800,000 – $1,500,000</option>
+                <option value="buy-1.5m-plus">Buy $1,500,000+</option>
               </select>
             </div>
             <div class="search-field">
@@ -2901,10 +3197,10 @@
               <label for="f-baths">Min Baths</label>
               <select id="f-baths">
                 <option value="0">Any</option>
+                <option value="2">2+</option>
                 <option value="3">3+</option>
                 <option value="4">4+</option>
                 <option value="5">5+</option>
-                <option value="6">6+</option>
               </select>
             </div>
             <button type="button" class="btn btn-outline filter-reset" id="filter-reset-btn" style="height:44px;">Reset</button>
@@ -2912,7 +3208,7 @@
         </div>
 
         <div class="listings-toolbar">
-          <div class="results-count" id="results-count">Showing <strong>0</strong> sample properties</div>
+          <div class="results-count" id="results-count">Showing <strong>0</strong> properties</div>
           <div class="toolbar-controls">
             <button type="button" class="saved-toggle" id="saved-only-btn" aria-pressed="false">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
@@ -2969,7 +3265,7 @@
               <img id="detail-main-img" src="" alt="" referrerpolicy="no-referrer" />
               <div class="img-fallback">
                 <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                <span id="detail-fallback-title">Sample Property</span>
+                <span id="detail-fallback-title">Property</span>
               </div>
               <button type="button" class="gallery-nav gallery-prev" id="gallery-prev" aria-label="Previous photo">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
@@ -2992,7 +3288,7 @@
                   </div>
                 </div>
                 <div style="text-align:right;">
-                  <div class="detail-price tabular" id="detail-price">₦0</div>
+                  <div class="detail-price tabular" id="detail-price">$0</div>
                   <div style="display:flex;gap:8px;margin-top:10px;justify-content:flex-end;flex-wrap:wrap;">
                     <button type="button" class="btn btn-outline btn-sm" id="detail-fav-btn" aria-pressed="false">Save Property</button>
                     <button type="button" class="btn btn-gold btn-sm" id="detail-book-btn">Book Viewing</button>
@@ -3003,33 +3299,33 @@
             </div>
 
             <div class="detail-section">
-              <h2>About This Property</h2>
+              <h2>Property Details</h2>
               <p id="detail-description"></p>
             </div>
 
             <div class="detail-section">
-              <h2>Key Features</h2>
+              <h2>Property Features</h2>
               <ul class="features-list" id="detail-features"></ul>
             </div>
 
             <div class="detail-section" style="border-bottom:0;">
-              <h2>Similar Sample Properties</h2>
+              <h2>Similar Properties</h2>
               <div class="properties-grid" id="similar-grid" style="grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));margin-top:18px;"></div>
             </div>
           </div>
 
           <aside class="sticky-panel" aria-labelledby="enquiry-panel-heading">
-            <h2 id="enquiry-panel-heading">Make an Enquiry</h2>
-            <p class="sticky-panel-sub">Demo enquiry form — validates entries and displays an on-screen confirmation without transmitting data.</p>
+            <h2 id="enquiry-panel-heading">Make an Inquiry</h2>
+            <p class="sticky-panel-sub">Request details or schedule a private tour. Preview form only — validates entries on-screen without transmitting data.</p>
 
             <div class="form-summary-error" id="enq-summary-error" role="alert"></div>
             <div class="form-success" id="enq-success" role="status" aria-live="polite">
               <div class="form-success-head">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Enquiry Recorded (Demo Only)</span>
+                <span>Inquiry Validated (Preview Only — Not Sent)</span>
               </div>
               <p id="enq-success-text"></p>
-              <button type="button" class="btn btn-outline btn-sm" style="margin-top:14px;" id="enq-reset-btn">Send Another Enquiry</button>
+              <button type="button" class="btn btn-outline btn-sm" style="margin-top:14px;" id="enq-reset-btn">Send Another Inquiry</button>
             </div>
 
             <form id="enquiry-form" novalidate>
@@ -3046,7 +3342,7 @@
                 </div>
                 <div class="form-group">
                   <label for="enq-phone">Phone Number <span class="req">*</span></label>
-                  <input id="enq-phone" type="tel" placeholder="e.g. 0800 000 0000" required />
+                  <input id="enq-phone" type="tel" placeholder="e.g. (512) 555-0199" required />
                   <span class="field-error">Please enter a valid phone number.</span>
                 </div>
                 <div class="form-group">
@@ -3055,7 +3351,7 @@
                     <option value="">Select method</option>
                     <option value="Phone Call">Phone Call</option>
                     <option value="Email">Email</option>
-                    <option value="WhatsApp">WhatsApp</option>
+                    <option value="Text Message">Text Message</option>
                   </select>
                   <span class="field-error">Please select a contact method.</span>
                 </div>
@@ -3073,8 +3369,8 @@
                   <span class="field-error">Please select buying or renting.</span>
                 </div>
                 <div class="form-group">
-                  <label for="enq-budget">Approximate Budget</label>
-                  <input id="enq-budget" type="text" placeholder="e.g. ₦150,000,000" />
+                  <label for="enq-budget">Approximate Budget (USD)</label>
+                  <input id="enq-budget" type="text" placeholder="e.g. $850,000" />
                 </div>
                 <div class="form-group">
                   <label for="enq-date">Preferred Viewing Date</label>
@@ -3086,8 +3382,8 @@
                   <span class="field-error">Please include a brief message.</span>
                 </div>
               </div>
-              <button type="submit" class="btn btn-teal" style="width:100%;margin-top:16px;">Submit Enquiry</button>
-              <p class="form-disclaimer">This is a static demonstration site. Submitting this form does not send or store your personal details.</p>
+              <button type="submit" class="btn btn-teal" style="width:100%;margin-top:16px;">Submit Inquiry</button>
+              <p class="form-disclaimer">Illustrative listing shown for presentation purposes. Submitting this form does not send or store your personal details.</p>
             </form>
           </aside>
         </div>
@@ -3104,7 +3400,7 @@
             <span>Book a Viewing</span>
           </nav>
           <h1>Request a Property Viewing</h1>
-          <p>Select a sample property, preferred date, and time window. All submissions are treated as viewing requests rather than confirmed bookings.</p>
+          <p>Select a property, preferred date, and time window. All submissions are treated as tour requests rather than confirmed appointments.</p>
         </div>
       </div>
       <div class="container section" style="padding-top:44px;">
@@ -3142,7 +3438,7 @@
             <div class="form-success" id="view-success" role="status" aria-live="polite">
               <div class="form-success-head">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Viewing Request Received (Demo Only)</span>
+                <span>Viewing Request Validated (Preview Only — Not Booked)</span>
               </div>
               <p id="view-success-text"></p>
               <button type="button" class="btn btn-outline btn-sm" style="margin-top:16px;" id="view-reset-btn">Request Another Viewing</button>
@@ -3183,7 +3479,7 @@
                 </div>
                 <div class="form-group">
                   <label for="vr-phone">Phone Number <span class="req">*</span></label>
-                  <input id="vr-phone" type="tel" placeholder="e.g. 0800 000 0000" required />
+                  <input id="vr-phone" type="tel" placeholder="e.g. (512) 555-0199" required />
                   <span class="field-error">Please enter a valid phone number.</span>
                 </div>
               </div>
@@ -3218,8 +3514,8 @@
                   <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
                 </div>
                 <div>
-                  <strong>Sales &amp; Lettings</strong>
-                  <span>Support discussions for both outright sales and annual residential rentals.</span>
+                  <strong>Sales &amp; Leasing</strong>
+                  <span>Support discussions for both home sales and residential leasing across Austin, Texas.</span>
                 </div>
               </div>
               <div class="info-item">
@@ -3239,7 +3535,7 @@
             <div class="form-success" id="sell-success" role="status" aria-live="polite">
               <div class="form-success-head">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Owner Details Received (Demo Only)</span>
+                <span>Owner Details Validated (Preview Only — Not Sent)</span>
               </div>
               <p id="sell-success-text"></p>
               <button type="button" class="btn btn-outline btn-sm" style="margin-top:16px;" id="sell-reset-btn">Submit Another Property</button>
@@ -3251,11 +3547,11 @@
                   <label for="sp-type">Property Type <span class="req">*</span></label>
                   <select id="sp-type" required>
                     <option value="">Select property type</option>
-                    <option value="House">House / Villa</option>
-                    <option value="Duplex">Duplex</option>
-                    <option value="Apartment">Apartment</option>
+                    <option value="Single-Family Home">Single-Family Home</option>
+                    <option value="Condo">Condo</option>
+                    <option value="Townhouse">Townhouse</option>
                     <option value="Penthouse">Penthouse</option>
-                    <option value="Land">Residential Land</option>
+                    <option value="Residential Land">Residential Land</option>
                   </select>
                   <span class="field-error">Please select a property type.</span>
                 </div>
@@ -3270,12 +3566,12 @@
                 </div>
                 <div class="form-group">
                   <label for="sp-location">Property Location <span class="req">*</span></label>
-                  <input id="sp-location" type="text" placeholder="e.g. Lekki Phase 1, Lagos" required />
+                  <input id="sp-location" type="text" placeholder="e.g. Hyde Park, Austin, TX 78751" required />
                   <span class="field-error">Please enter the property location.</span>
                 </div>
                 <div class="form-group">
-                  <label for="sp-value">Estimated Value / Rental Price (₦)</label>
-                  <input id="sp-value" type="text" placeholder="e.g. ₦220,000,000 or ₦8M/yr" />
+                  <label for="sp-value">Estimated Value / Monthly Rent (USD)</label>
+                  <input id="sp-value" type="text" placeholder="e.g. $850,000 or $4,200/mo" />
                 </div>
                 <div class="form-group full">
                   <label for="sp-name">Your Full Name <span class="req">*</span></label>
@@ -3289,7 +3585,7 @@
                 </div>
                 <div class="form-group">
                   <label for="sp-phone">Phone Number <span class="req">*</span></label>
-                  <input id="sp-phone" type="tel" placeholder="e.g. 0800 000 0000" required />
+                  <input id="sp-phone" type="tel" placeholder="e.g. (512) 555-0199" required />
                   <span class="field-error">Please enter a valid phone number.</span>
                 </div>
                 <div class="form-group full">
@@ -3315,7 +3611,7 @@
             <span>About</span>
           </nav>
           <h1>About Havenmark Estates</h1>
-          <p>A calm, client-first real estate approach designed to make exploring, comparing, and enquiring about homes feel clear and considered.</p>
+          <p>A calm, client-first real estate approach designed to make exploring, comparing, and inquiring about homes feel clear and considered.</p>
         </div>
       </div>
 
@@ -3325,11 +3621,11 @@
             <div>
               <span class="eyebrow">Introduction</span>
               <h2 class="section-heading" style="margin-bottom:16px;">Built Around Clarity, Care, and Better Property Decisions.</h2>
-              <p style="color:var(--muted-dark);line-height:1.75;margin-bottom:14px;">Havenmark Estates is presented here as a sample real estate website showcasing how buyers, tenants, and property owners can discover residential homes with confidence and ease.</p>
-              <p style="color:var(--muted-dark);line-height:1.75;">Rather than rushing visitors through noisy listings or exaggerated claims, our focus is on readable property information, clean photography, honest labelling, and straightforward ways to request a conversation or viewing.</p>
+              <p style="color:var(--muted-dark);line-height:1.75;margin-bottom:14px;">Havenmark Estates serves buyers, renters, and property owners across Austin, Texas, combining curated neighborhood expertise with a straightforward home-search experience.</p>
+              <p style="color:var(--muted-dark);line-height:1.75;">Rather than rushing clients through noisy listings or exaggerated claims, our focus is on readable property details, clear photography, transparent pricing, and simple ways to request a conversation or private showing.</p>
             </div>
             <div class="about-media media-frame">
-              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Bright modern residential living room interior with natural light" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('is-broken')" />
+              <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&q=80" alt="Bright modern American residential exterior and landscaped entryway" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('is-broken')" />
               <div class="img-fallback">
                 <span>Havenmark Estates Interior</span>
               </div>
@@ -3351,7 +3647,7 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               </div>
               <h3>Transparency</h3>
-              <p>Clear listing details, upfront pricing in Naira, and honest labelling without misleading promises.</p>
+              <p>Clear listing details, upfront pricing in US Dollars, and honest descriptions without misleading promises.</p>
             </article>
             <article class="feature-card">
               <div class="feature-icon" aria-hidden="true">
@@ -3365,7 +3661,7 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
               </div>
               <h3>Thoughtful Approach</h3>
-              <p>Clean shortlists, organised viewing requests, and calm communication from first enquiry onward.</p>
+              <p>Clean shortlists, organized showing requests, and calm communication from first inquiry onward.</p>
             </article>
           </div>
         </div>
@@ -3377,7 +3673,7 @@
             <div class="cta-box-copy">
               <span class="eyebrow eyebrow-gold">Start a Conversation</span>
               <h2>Ready to Explore Your Options?</h2>
-              <p>Browse our sample listings or reach out using the contact page to see how Havenmark Estates supports buyers, renters, and property owners.</p>
+              <p>Browse our Austin listings or reach out using the contact page to see how Havenmark Estates supports buyers, renters, and property owners.</p>
             </div>
             <div class="cta-box-action" style="display:flex;gap:12px;flex-wrap:wrap;">
               <button type="button" class="btn btn-gold btn-lg" data-route="contact">Contact Us</button>
@@ -3398,7 +3694,7 @@
             <span>Contact</span>
           </nav>
           <h1>Speak With Our Team</h1>
-          <p>Questions about a property, neighbourhood, or listing your home? Send a message using the demonstration form below.</p>
+          <p>Questions about a property, neighborhood, or listing your home? Send a message using the form below.</p>
         </div>
       </div>
 
@@ -3406,7 +3702,7 @@
         <div class="two-col-page">
           <div class="info-card">
             <h2>Contact Details</h2>
-            <p style="color:var(--muted);line-height:1.65;">Agency contact details and opening hours are left as editable placeholders ready to be updated before live launch.</p>
+            <p style="color:var(--muted);line-height:1.65;">Austin, Texas office details and hours are editable placeholders ready to be updated with your verified contact information.</p>
             <div class="info-list">
               <div class="info-item">
                 <div class="info-item-icon" aria-hidden="true">
@@ -3414,7 +3710,7 @@
                 </div>
                 <div>
                   <strong>Office Address</strong>
-                  <span data-config="address">Office address — to be added</span>
+                  <span data-config="address">Demo office — Austin, TX 78701 (to be added)</span>
                 </div>
               </div>
               <div class="info-item">
@@ -3423,7 +3719,7 @@
                 </div>
                 <div>
                   <strong>Phone</strong>
-                  <span data-config="phone">Phone — to be added</span>
+                  <span data-config="phone">(512) 000-0000 — demo placeholder</span>
                 </div>
               </div>
               <div class="info-item">
@@ -3432,7 +3728,7 @@
                 </div>
                 <div>
                   <strong>Email</strong>
-                  <span data-config="email">Email — to be added</span>
+                  <span data-config="email">hello@example.com — to be added</span>
                 </div>
               </div>
               <div class="info-item">
@@ -3441,7 +3737,7 @@
                 </div>
                 <div>
                   <strong>Opening Hours</strong>
-                  <span data-config="hours">Hours — to be added</span>
+                  <span data-config="hours">Mon–Sat, 9:00 AM – 6:00 PM CT (to be updated)</span>
                 </div>
               </div>
             </div>
@@ -3455,7 +3751,7 @@
             <div class="form-success" id="contact-success" role="status" aria-live="polite">
               <div class="form-success-head">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Message Recorded (Demo Only)</span>
+                <span>Message Validated (Preview Only — Not Sent)</span>
               </div>
               <p id="contact-success-text"></p>
               <button type="button" class="btn btn-outline btn-sm" style="margin-top:16px;" id="contact-reset-btn">Write Another Message</button>
@@ -3475,7 +3771,7 @@
                 </div>
                 <div class="form-group">
                   <label for="ct-phone">Phone Number</label>
-                  <input id="ct-phone" type="tel" placeholder="Optional phone number" />
+                  <input id="ct-phone" type="tel" placeholder="e.g. (512) 555-0199 (optional)" />
                 </div>
                 <div class="form-group">
                   <label for="ct-topic">How Can We Help? <span class="req">*</span></label>
@@ -3483,8 +3779,8 @@
                     <option value="">Select a topic</option>
                     <option value="Buying a property">Buying a property</option>
                     <option value="Renting a property">Renting a property</option>
-                    <option value="Selling or letting my property">Selling or letting my property</option>
-                    <option value="General enquiry">General enquiry</option>
+                    <option value="Selling or leasing my property">Selling or leasing my property</option>
+                    <option value="General inquiry">General inquiry</option>
                   </select>
                   <span class="field-error">Please choose a topic.</span>
                 </div>
@@ -3523,7 +3819,7 @@
               </span>
             </span>
           </a>
-          <p class="footer-desc">Helping buyers, tenants, and property owners explore well-presented residential options across Lagos with clarity and personal care.</p>
+          <p class="footer-desc">Helping buyers, renters, and property owners explore well-presented residential options across Austin, Texas with clarity and personal care.</p>
         </div>
 
         <div class="footer-col">
@@ -3543,9 +3839,9 @@
           <h3>Categories</h3>
           <ul class="footer-links">
             <li><button type="button" data-category="luxury">Luxury Homes</button></li>
-            <li><button type="button" data-category="apartments">Apartments</button></li>
+            <li><button type="button" data-category="condos">Condos</button></li>
             <li><button type="button" data-category="family">Family Homes</button></li>
-            <li><button type="button" data-category="rental">Rental Properties</button></li>
+            <li><button type="button" data-category="rental">Rentals</button></li>
             <li><button type="button" data-category="investment">Investment Properties</button></li>
             <li><button type="button" data-category="new">New Listings</button></li>
           </ul>
@@ -3554,10 +3850,10 @@
         <div class="footer-col">
           <h3>Contact</h3>
           <ul class="footer-contact-list">
-            <li data-config="address">Office address — to be added</li>
-            <li data-config="phone">Phone — to be added</li>
-            <li data-config="email">Email — to be added</li>
-            <li data-config="hours">Hours — to be added</li>
+            <li data-config="address">Demo office — Austin, TX 78701 (to be added)</li>
+            <li data-config="phone">(512) 000-0000 — demo placeholder</li>
+            <li data-config="email">hello@example.com — to be added</li>
+            <li data-config="hours">Mon–Sat, 9:00 AM – 6:00 PM CT (to be updated)</li>
           </ul>
           <div class="footer-socials" aria-label="Social media placeholders">
             <button type="button" data-social="Instagram">Instagram</button>
@@ -3570,7 +3866,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© Havenmark Estates. Sample website — listings and testimonials shown are examples for demonstration.</p>
+        <p>© Havenmark Estates · Austin, Texas. Listings, prices, and testimonials shown are illustrative examples for presentation purposes.</p>
         <div class="footer-legal">
           <button type="button" data-modal="privacy">Privacy Policy</button>
           <button type="button" data-modal="terms">Terms of Service</button>
@@ -3607,41 +3903,43 @@
        Update these strings before publishing your live agency website.
        --------------------------------------------------------------------- */
     const SITE_CONFIG = {
-      address: "Office address — to be added",
-      phone: "Phone — to be added",
-      email: "Email — to be added",
-      hours: "Hours — to be added"
+      address: "Demo office — Austin, TX 78701 (to be added)",
+      phone: "(512) 000-0000 — demo placeholder",
+      email: "hello@example.com — to be added",
+      hours: "Mon–Sat, 9:00 AM – 6:00 PM CT (to be updated)"
     };
 
     /* ---------------------------------------------------------------------
-       EDITABLE SAMPLE PROPERTIES ARRAY (9 Total — 6 Featured on Homepage)
-       Prices are numeric values in Nigerian Naira (₦).
+       EDITABLE PROPERTIES ARRAY (9 Total — 6 Featured on Homepage)
+       Prices are numeric values in US Dollars ($).
        --------------------------------------------------------------------- */
     const PROPERTIES = [
       {
-        id: "palm-court-villa",
-        title: "The Palm Court Villa",
-        location: "Ikoyi, Lagos",
-        neighbourhood: "Ikoyi Lagos",
-        price: 850000000,
-        priceLabel: "₦850,000,000",
+        id: "barton-ridge-estate",
+        title: "The Barton Ridge Estate",
+        address: "4108 Ridgewood Crest Dr",
+        location: "Westlake Hills, TX 78746",
+        neighborhood: "Westlake Hills Austin Texas 78746",
+        price: 2450000,
+        priceLabel: "$2,450,000",
         mode: "sale",
-        type: "House",
+        type: "Single-Family Home",
         beds: 5,
-        baths: 6,
-        size: 720,
+        baths: 5.5,
+        size: 4850,
+        garage: "3-car garage",
         featured: true,
         categories: ["luxury", "family", "new"],
-        description: "A serene contemporary villa set within a landscaped Ikoyi compound. Designed for effortless family living and quiet entertaining, the residence pairs double-height reception rooms with shaded terraces, a private swimming pool, and generous en-suite bedrooms filled with natural daylight.",
+        description: "Set on a gated hillside lot in Westlake Hills, this contemporary American estate blends warm limestone exteriors with sunlit open-plan living. Expansive sliding glass walls connect the great room and chef's kitchen to a covered veranda, outdoor dining terrace, and sparkling lap pool.",
         features: [
-          "Private swimming pool and timber sun deck",
-          "Double-height formal living and dining pavilion",
-          "Fully fitted show kitchen plus service kitchen",
-          "All five bedrooms en-suite with walk-in wardrobes",
-          "Dedicated home study and upstairs family lounge",
-          "Landscaped garden terrace and covered parking",
-          "Two-room staff quarters with independent entrance",
-          "Sample listing specification for demonstration"
+          "Heated swimming pool with travertine patio and fire pit",
+          "Vaulted great room with white oak flooring and fireplace",
+          "Chef's kitchen with waterfall island and butler's pantry",
+          "Five spacious bedrooms including main-level primary suite",
+          "Dedicated home office and upstairs media lounge",
+          "Attached 3-car garage with EV charger pre-wiring",
+          "Covered outdoor kitchen and landscaped privacy yard",
+          "Located in the sought-after Westlake Hills corridor"
         ],
         images: [
           "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1400&q=80",
@@ -3651,29 +3949,31 @@
         ]
       },
       {
-        id: "azure-heights-penthouse",
-        title: "Azure Heights Penthouse",
-        location: "Victoria Island, Lagos",
-        neighbourhood: "Victoria Island Lagos",
-        price: 420000000,
-        priceLabel: "₦420,000,000",
+        id: "skyline-terrace-penthouse",
+        title: "Skyline Terrace Penthouse",
+        address: "201 Brazos St, Unit PH-2",
+        location: "Downtown Austin, TX 78701",
+        neighborhood: "Downtown Austin Texas 78701",
+        price: 1295000,
+        priceLabel: "$1,295,000",
         mode: "sale",
         type: "Penthouse",
-        beds: 4,
-        baths: 5,
-        size: 410,
+        beds: 3,
+        baths: 3.5,
+        size: 2940,
+        garage: "2 reserved spaces",
         featured: true,
-        categories: ["luxury", "apartments", "investment", "new"],
-        description: "Perched above Victoria Island, this expansive penthouse balances clean architectural lines with panoramic glazing and wraparound outdoor terraces. Ideal for buyers seeking elevated urban living or a strong corporate-ready residence.",
+        categories: ["luxury", "condos", "investment", "new"],
+        description: "Perched above the Downtown Austin skyline, this corner penthouse pairs crisp architectural finishes with wraparound terraces and sweeping views of Lady Bird Lake. Thoughtfully laid out for elevated urban living, entertaining, or long-term executive appeal.",
         features: [
-          "Wraparound private balcony terrace with city outlook",
-          "Floor-to-ceiling tinted glazing throughout main lounge",
-          "Private lift lobby opening directly into residence",
-          "Modern stone-topped kitchen with integrated appliances",
-          "Primary suite featuring lounge corner and dual vanities",
-          "Dedicated guest powder room and laundry utility",
-          "Resident fitness room and basement parking allocation",
-          "Sample listing specification for demonstration"
+          "Wraparound private terrace with skyline and lake views",
+          "Floor-to-ceiling low-E windows filling living spaces",
+          "Controlled elevator foyer leading directly into unit",
+          "Custom quartz kitchen with built-in wine refrigeration",
+          "Primary suite with spa bath, soaking tub, and walk-in closet",
+          "Guest powder room and dedicated full laundry room",
+          "Concierge lobby, fitness center, and 2 garage spaces",
+          "Steps from Austin dining, trailheads, and cultural venues"
         ],
         images: [
           "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1400&q=80",
@@ -3683,61 +3983,65 @@
         ]
       },
       {
-        id: "brick-lane-family-house",
-        title: "The Brick Lane Family House",
-        location: "Lekki Phase 1, Lagos",
-        neighbourhood: "Lekki Phase 1 Lagos",
-        price: 185000000,
-        priceLabel: "₦185,000,000",
+        id: "oaklawn-craftsman-home",
+        title: "Oaklawn Craftsman Home",
+        address: "1724 Elmwood Ave",
+        location: "Hyde Park, TX 78751",
+        neighborhood: "Hyde Park Austin Texas 78751",
+        price: 785000,
+        priceLabel: "$785,000",
         mode: "sale",
-        type: "House",
+        type: "Single-Family Home",
         beds: 4,
-        baths: 4,
-        size: 350,
+        baths: 3,
+        size: 2680,
+        garage: "2-car garage",
         featured: true,
         categories: ["family"],
-        description: "Warm textures, bright open living spaces, and a practical family floor plan define this detached house in Lekki Phase 1. Set along a calm residential street, it offers comfortable separation between everyday family rooms and private upstairs suites.",
+        description: "Set along a tree-lined street in historic Hyde Park, this updated Craftsman single-family home balances classic curb appeal with bright modern interiors. A welcoming front porch, open kitchen island, and shaded backyard deck make everyday living effortless.",
         features: [
-          "Bright open-plan living and formal dining area",
-          "Contemporary fitted kitchen with central island",
-          "Four spacious bedrooms with built-in cabinetry",
-          "Upstairs family lounge ideal for quiet evenings",
-          "Paved courtyard with space for three vehicles",
-          "Outdoor utility area and storage room",
-          "Good proximity to schools, cafes, and main roads",
-          "Sample listing specification for demonstration"
+          "Classic front porch overlooking mature shade trees",
+          "Open-plan living, dining, and renovated kitchen layout",
+          "Custom shaker cabinetry with stainless steel appliances",
+          "Four bright bedrooms with generous closet storage",
+          "Flexible upstairs loft ideal for office or playroom",
+          "Detached 2-car garage and widened driveway access",
+          "Fenced backyard with cedar deck and garden beds",
+          "Minutes from neighborhood parks, cafes, and schools"
         ],
         images: [
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+          "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1400&q=80"
         ]
       },
       {
-        id: "marina-view-apartment",
-        title: "Marina View Apartment",
-        location: "Eko Atlantic, Lagos",
-        neighbourhood: "Eko Atlantic Lagos",
-        price: 6500000,
-        priceLabel: "₦6,500,000/year",
+        id: "congress-row-residence",
+        title: "Congress Row Residence",
+        address: "1805 S Congress Ave, Unit 408",
+        location: "South Congress, TX 78704",
+        neighborhood: "South Congress Austin Texas 78704",
+        price: 4200,
+        priceLabel: "$4,200/mo",
         mode: "rent",
-        type: "Apartment",
-        beds: 3,
-        baths: 3,
-        size: 165,
+        type: "Condo",
+        beds: 2,
+        baths: 2,
+        size: 1420,
+        garage: "1 garage space",
         featured: true,
-        categories: ["apartments", "rental", "new"],
-        description: "A crisp, contemporary three-bedroom rental residence designed for easy coastal living in Eko Atlantic. Natural light fills the corner living room, opening onto a sheltered balcony suited for morning coffee or quiet evenings.",
+        categories: ["condos", "rental", "new"],
+        description: "A crisp, contemporary two-bedroom condo right along the vibrant South Congress corridor. Sunlight pours through oversized windows onto hardwood floors, opening to a private balcony designed for morning coffee above the neighborhood buzz.",
         features: [
-          "Three well-proportioned en-suite bedrooms",
-          "Corner living room opening to a private balcony",
-          "Sleek fitted kitchen with ample storage cabinetry",
-          "Lift access and concierge reception desk",
-          "Allocated covered parking space",
-          "24-hour managed estate utilities placeholder",
-          "Flexible annual tenancy discussion example",
-          "Sample listing specification for demonstration"
+          "Two well-proportioned bedrooms with full en-suite baths",
+          "Open living area opening onto a sheltered balcony",
+          "Modern galley kitchen with quartz counters and pantry",
+          "In-unit stacked washer and dryer included",
+          "Secure lobby entry, package room, and elevator access",
+          "One reserved space in the covered resident garage",
+          "Community rooftop terrace with outdoor seating",
+          "Walkable to South Congress dining, shops, and transit"
         ],
         images: [
           "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1400&q=80",
@@ -3747,158 +4051,168 @@
         ]
       },
       {
-        id: "gardenia-duplex",
-        title: "Gardenia Duplex",
-        location: "Ajah, Lagos",
-        neighbourhood: "Ajah Lagos",
-        price: 120000000,
-        priceLabel: "₦120,000,000",
+        id: "bluebonnet-modern-townhouse",
+        title: "Bluebonnet Modern Townhouse",
+        address: "912 Rabb Rd",
+        location: "Barton Hills, TX 78704",
+        neighborhood: "Barton Hills Austin Texas 78704",
+        price: 645000,
+        priceLabel: "$645,000",
         mode: "sale",
-        type: "Duplex",
-        beds: 4,
-        baths: 5,
-        size: 300,
+        type: "Townhouse",
+        beds: 3,
+        baths: 3,
+        size: 2180,
+        garage: "2-car garage",
         featured: true,
         categories: ["family", "investment"],
-        description: "Well-balanced and inviting, Gardenia Duplex delivers four generous bedrooms across two thoughtfully arranged levels in Ajah. A welcoming patio and landscaped side strip make this a practical choice for growing households.",
+        description: "Clean-lined and low-maintenance, this three-story townhouse in Barton Hills delivers generous natural light, flexible living levels, and an inviting private patio. Convenient to Zilker Park and central Austin employers.",
         features: [
-          "Four en-suite bedrooms plus guest restroom",
-          "Bright ground-floor living and dining suite",
-          "Clean modern kitchen with pantry storage",
-          "First-floor balcony overlooking the compound",
-          "Interlocked driveway with room for two cars",
-          "Calm residential setting with gated access",
-          "Appealing entry point for long-term owners",
-          "Sample listing specification for demonstration"
+          "Three full bedrooms and three modern tiled bathrooms",
+          "Bright main-level living room with recessed lighting",
+          "Sleek kitchen featuring island seating and gas range",
+          "Second-floor balcony overlooking quiet residential street",
+          "Attached 2-car garage with interior foyer entry",
+          "Private fenced courtyard patio for pets or grilling",
+          "Energy-efficient HVAC and double-pane windows",
+          "Close to greenbelt trails, parks, and downtown"
         ],
         images: [
           "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=80",
-          "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1400&q=80"
+          "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1400&q=80"
         ]
       },
       {
-        id: "investors-duplex-pair",
-        title: "The Investor's Duplex Pair",
-        location: "Sangotedo, Lagos",
-        neighbourhood: "Sangotedo Lagos",
-        price: 145000000,
-        priceLabel: "₦145,000,000",
+        id: "laguna-point-duplex",
+        title: "Laguna Point Duplex",
+        address: "2315 Windsor Rd",
+        location: "Tarrytown, TX 78703",
+        neighborhood: "Tarrytown Austin Texas 78703",
+        price: 1150000,
+        priceLabel: "$1,150,000",
         mode: "sale",
-        type: "Duplex",
-        beds: 8,
-        baths: 8,
-        size: 520,
+        type: "Townhouse",
+        beds: 6,
+        baths: 5,
+        size: 3920,
+        garage: "2-car garage",
         featured: true,
         categories: ["investment", "family"],
-        description: "A dual-unit opportunity combining two mirror-image four-bedroom duplexes on one well-utilised plot in Sangotedo. Well suited to multi-generational families or buyers seeking dual rental income potential.",
+        description: "A rare dual-residence townhome opportunity in prestigious Tarrytown combining two well-proportioned three-bedroom units under one roof. Ideal for multi-generational living, owner-occupants, or buyers pursuing steady long-term rental income.",
         features: [
-          "Two self-contained four-bedroom duplexes",
-          "Independent entrances and private parking bays",
-          "Eight total en-suite bedrooms across both units",
-          "Separate utility metering layout ready",
-          "Two fitted kitchens with durable stone surfaces",
-          "Balconies serving primary upper-floor suites",
-          "Flexible hold-and-rent or family compound use",
-          "Sample listing specification for demonstration"
+          "Two thoughtfully designed three-bedroom residential units",
+          "Separate front entries and individually metered utilities",
+          "Six total bedrooms and five full bathrooms",
+          "Updated kitchens with durable quartz countertops",
+          "Attached 2-car garage plus additional driveway parking",
+          "Private fenced yard space assigned to each unit",
+          "Strong long-term rental demand in Central Austin",
+          "Quiet tree-lined avenue near parks and Lake Austin"
         ],
         images: [
           "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
-          "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1400&q=80",
-          "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80",
-          "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1400&q=80"
+          "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1400&q=80",
+          "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1400&q=80",
+          "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1400&q=80"
         ]
       },
       {
-        id: "harbourfront-terrace-loft",
-        title: "Harbourfront Terrace Loft",
-        location: "Ikoyi, Lagos",
-        neighbourhood: "Ikoyi Lagos",
-        price: 14000000,
-        priceLabel: "₦14,000,000/year",
+        id: "red-river-loft-condo",
+        title: "Red River Loft Condo",
+        address: "604 E 4th St, Unit 612",
+        location: "Downtown Austin, TX 78701",
+        neighborhood: "Downtown Austin Texas 78701",
+        price: 5600,
+        priceLabel: "$5,600/mo",
         mode: "rent",
-        type: "Apartment",
+        type: "Condo",
         beds: 3,
-        baths: 4,
-        size: 230,
+        baths: 2.5,
+        size: 1980,
+        garage: "2 garage spaces",
         featured: false,
-        categories: ["luxury", "apartments", "rental"],
-        description: "An airy Ikoyi rental apartment featuring refined interior finishes, an oversized terrace, and calm residential surroundings. Thoughtfully configured for diplomats, executives, or families relocating to Lagos.",
+        categories: ["luxury", "condos", "rental"],
+        description: "An airy sixth-floor loft condo offering elevated urban style in the heart of Downtown Austin. Generous ceiling height, warm interior tones, and a wide covered balcony suit executives or relocating households seeking turnkey comfort.",
         features: [
-          "Three spacious en-suite bedrooms plus guest WC",
-          "Generous reception room with dining alcove",
-          "Covered terrace suitable for outdoor seating",
-          "Dedicated service entrance and utility space",
-          "Quiet boutique residential building layout",
-          "Two allocated parking spaces",
-          "Sample listing specification for demonstration"
+          "Three comfortable bedrooms plus guest half bath",
+          "Open-concept living and dining area with wide windows",
+          "Covered balcony ideal for evening skyline views",
+          "Contemporary kitchen with stainless steel appliances",
+          "Two reserved spaces in secured underground garage",
+          "Building fitness studio, pool deck, and concierge",
+          "Convenient to tech offices, trails, and dining"
         ],
         images: [
-          "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1400&q=80",
-          "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80",
+          "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1400&q=80",
+          "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1400&q=80"
         ]
       },
       {
-        id: "crescent-court-residence",
-        title: "Crescent Court Residence",
-        location: "Victoria Island, Lagos",
-        neighbourhood: "Victoria Island Lagos",
-        price: 9500000,
-        priceLabel: "₦9,500,000/year",
+        id: "st-elmo-corner-townhouse",
+        title: "St. Elmo Corner Townhouse",
+        address: "4312 Alpine Rd",
+        location: "South Congress, TX 78704",
+        neighborhood: "South Congress Austin Texas 78704",
+        price: 3450,
+        priceLabel: "$3,450/mo",
         mode: "rent",
-        type: "Apartment",
+        type: "Townhouse",
         beds: 2,
-        baths: 3,
-        size: 145,
+        baths: 2.5,
+        size: 1640,
+        garage: "1-car garage",
         featured: false,
-        categories: ["apartments", "rental", "new"],
-        description: "Smart, low-maintenance two-bedroom apartment located close to Victoria Island's dining, commercial, and waterfront corridors. Bright neutral finishes make it easy to personalise from day one.",
+        categories: ["rental", "new"],
+        description: "Bright, well-crafted corner townhouse tucked into the revitalized South Congress area. Thoughtful storage, neutral finishes, and an attached garage deliver comfortable low-maintenance living close to local coffee roasters and shops.",
         features: [
-          "Two en-suite bedrooms with fitted wardrobes",
-          "Sunlit open-plan lounge and dining area",
-          "Guest restroom off the main entrance foyer",
-          "Clean contemporary kitchen with breakfast bar",
-          "Resident elevator and controlled lobby entry",
-          "Private balcony for fresh air and greenery",
-          "Sample listing specification for demonstration"
+          "Two spacious upstairs suites with private baths",
+          "Corner-unit daylight across main living and kitchen",
+          "Guest half bath located off the entry hallway",
+          "Quartz kitchen counters with breakfast bar seating",
+          "Attached 1-car garage plus street guest parking",
+          "Private entry patio and easy-care landscaping",
+          "Quick access to I-35, downtown, and local dining"
         ],
         images: [
-          "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1400&q=80",
+          "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1400&q=80"
         ]
       },
       {
-        id: "oakwood-corner-residence",
-        title: "Oakwood Corner Residence",
-        location: "Lekki Phase 1, Lagos",
-        neighbourhood: "Lekki Phase 1 Lagos",
-        price: 265000000,
-        priceLabel: "₦265,000,000",
+        id: "laurel-hollow-family-home",
+        title: "Laurel Hollow Family Home",
+        address: "5519 Redbud Trail",
+        location: "Westlake Hills, TX 78746",
+        neighborhood: "Westlake Hills Austin Texas 78746",
+        price: 1485000,
+        priceLabel: "$1,485,000",
         mode: "sale",
-        type: "House",
-        beds: 5,
-        baths: 5,
-        size: 440,
+        type: "Single-Family Home",
+        beds: 4,
+        baths: 4,
+        size: 3560,
+        garage: "3-car garage",
         featured: false,
         categories: ["luxury", "family", "investment"],
-        description: "Set on a sunlit corner plot in Lekki Phase 1, Oakwood Corner Residence pairs crisp architectural geometry with warm timber accents, generous parking, and inviting indoor-outdoor gathering areas.",
+        description: "Set on a quiet cul-de-sac lot in Westlake Hills, this inviting American single-family residence offers generous living areas, timeless architectural details, and mature oak trees framing an expansive backyard lawn.",
         features: [
-          "Corner-plot orientation for abundant daylight",
-          "Five en-suite bedrooms and family TV lounge",
-          "Generous fitted kitchen with sleek cabinetry",
-          "Outdoor shaded veranda for entertaining",
-          "Staff quarters and independent utility room",
-          "Gated residential compound with wide driveway",
-          "Sample listing specification for demonstration"
+          "Generous corner lot shaded by mature live oaks",
+          "Four bedrooms with four full updated bathrooms",
+          "Open family room anchored by a stone hearth fireplace",
+          "Gourmet kitchen with large island and walk-in pantry",
+          "Covered back patio overlooking private grassy yard",
+          "Attached 3-car garage with workshop storage nook",
+          "Easy commute to downtown Austin and top-rated schools"
         ],
         images: [
           "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1400&q=80",
-          "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=1400&q=80",
+          "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=80",
           "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1400&q=80"
         ]
@@ -3909,27 +4223,27 @@
       {
         id: "luxury",
         label: "Luxury Homes",
-        image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=78"
+        image: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=78"
       },
       {
-        id: "apartments",
-        label: "Apartments",
-        image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=78"
+        id: "condos",
+        label: "Condos",
+        image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=78"
       },
       {
         id: "family",
         label: "Family Homes",
-        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=78"
+        image: "https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=900&q=78"
       },
       {
         id: "rental",
-        label: "Rental Properties",
+        label: "Rentals",
         image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=78"
       },
       {
         id: "investment",
         label: "Investment Properties",
-        image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=78"
+        image: "https://images.unsplash.com/photo-1598228723793-52759bba239c?auto=format&fit=crop&w=900&q=78"
       },
       {
         id: "new",
@@ -3940,19 +4254,19 @@
 
     const FEATURED_LOCATIONS = [
       {
-        name: "Ikoyi Lagos",
-        searchKey: "Ikoyi",
+        name: "Westlake Hills, TX",
+        searchKey: "Westlake Hills",
         image: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80"
       },
       {
-        name: "Lekki Phase 1 Lagos",
-        searchKey: "Lekki Phase 1",
-        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+        name: "Downtown Austin, TX",
+        searchKey: "Downtown Austin",
+        image: "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=1000&q=80"
       },
       {
-        name: "Victoria Island Lagos",
-        searchKey: "Victoria Island",
-        image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80"
+        name: "South Congress, TX",
+        searchKey: "South Congress",
+        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
       }
     ];
 
@@ -4054,7 +4368,6 @@
             </div>
             <div class="card-badges">
               <span class="badge ${badgeClass}">${badgeText}</span>
-              <span class="badge badge-sample">Sample Listing</span>
             </div>
             <button
               type="button"
@@ -4077,9 +4390,9 @@
               <span>${escapeHtml(p.location)}</span>
             </div>
             <div class="card-specs tabular">
-              <span class="spec-item">${ICONS.bed} ${p.beds} beds</span>
-              <span class="spec-item">${ICONS.bath} ${p.baths} baths</span>
-              <span class="spec-item">${ICONS.size} ${p.size} sqm</span>
+              <span class="spec-item">${ICONS.bed} ${p.beds} bd</span>
+              <span class="spec-item">${ICONS.bath} ${p.baths} ba</span>
+              <span class="spec-item">${ICONS.size} ${p.size.toLocaleString("en-US")} sq ft</span>
             </div>
             <div class="card-actions">
               <button type="button" class="btn btn-teal btn-sm" data-open-property="${escapeHtml(p.id)}">View Property</button>
@@ -4106,7 +4419,7 @@
             <div class="media-frame" style="position:absolute;inset:0;">
               <img
                 src="${escapeHtml(cat.image)}"
-                alt="${escapeHtml(cat.label)} sample category"
+                alt="${escapeHtml(cat.label)} in Austin, Texas"
                 loading="lazy"
                 referrerpolicy="no-referrer"
                 onerror="this.parentElement.classList.add('is-broken')"
@@ -4116,7 +4429,7 @@
             <div class="category-scrim" aria-hidden="true"></div>
             <div class="category-label">
               <h3>${escapeHtml(cat.label)}</h3>
-              <span class="tabular">${count} sample ${count === 1 ? "property" : "properties"} ${ICONS.arrow}</span>
+              <span class="tabular">${count} ${count === 1 ? "property" : "properties"} ${ICONS.arrow}</span>
             </div>
           </button>
         `;
@@ -4142,7 +4455,7 @@
             <div class="location-scrim" aria-hidden="true"></div>
             <div class="location-content">
               <h3>${escapeHtml(loc.name)}</h3>
-              <div class="location-meta tabular">${count} sample ${count === 1 ? "property" : "properties"} listed</div>
+              <div class="location-meta tabular">${count} ${count === 1 ? "property" : "properties"} listed</div>
               <button type="button" class="btn btn-gold btn-sm" data-location-filter="${escapeHtml(loc.searchKey)}">Explore Properties</button>
             </div>
           </article>
@@ -4155,11 +4468,11 @@
        --------------------------------------------------------------------- */
     function matchesBudget(p, budgetKey) {
       if (!budgetKey || budgetKey === "all") return true;
-      if (budgetKey === "rent-under-10m") return p.mode === "rent" && p.price < 10000000;
-      if (budgetKey === "rent-10m-plus") return p.mode === "rent" && p.price >= 10000000;
-      if (budgetKey === "buy-under-150m") return p.mode === "sale" && p.price <= 150000000;
-      if (budgetKey === "buy-150m-300m") return p.mode === "sale" && p.price > 150000000 && p.price <= 300000000;
-      if (budgetKey === "buy-300m-plus") return p.mode === "sale" && p.price > 300000000;
+      if (budgetKey === "rent-under-4k") return p.mode === "rent" && p.price < 4000;
+      if (budgetKey === "rent-4k-plus") return p.mode === "rent" && p.price >= 4000;
+      if (budgetKey === "buy-under-800k") return p.mode === "sale" && p.price <= 800000;
+      if (budgetKey === "buy-800k-1.5m") return p.mode === "sale" && p.price > 800000 && p.price <= 1500000;
+      if (budgetKey === "buy-1.5m-plus") return p.mode === "sale" && p.price > 1500000;
       return true;
     }
 
@@ -4176,7 +4489,7 @@
         if (f.baths > 0 && p.baths < f.baths) return false;
         if (!matchesBudget(p, f.budget)) return false;
         if (q) {
-          const hay = `${p.title} ${p.location} ${p.neighbourhood} ${p.type} ${p.description}`.toLowerCase();
+          const hay = `${p.title} ${p.address} ${p.location} ${p.neighborhood} ${p.type} ${p.description}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -4243,19 +4556,19 @@
         const cat = CATEGORIES.find((c) => c.id === state.filters.category);
         titleEl.textContent = cat ? cat.label : "Explore Properties";
         crumbEl.textContent = cat ? cat.label : "Properties";
-        subEl.textContent = "Showing sample properties matching your selected category.";
+        subEl.textContent = "Showing properties matching your selected category.";
       } else if (state.filters.mode === "sale") {
         titleEl.textContent = "Properties for Sale";
         crumbEl.textContent = "Buy";
-        subEl.textContent = "Browse sample houses, duplexes, and penthouses available for purchase across Lagos.";
+        subEl.textContent = "Browse single-family homes, condos, townhomes, and penthouses for sale across Austin, Texas.";
       } else if (state.filters.mode === "rent") {
         titleEl.textContent = "Properties for Rent";
         crumbEl.textContent = "Rent";
-        subEl.textContent = "Explore sample apartments and rental residences available for annual lease in Lagos.";
+        subEl.textContent = "Explore condos and townhouses available for monthly lease in Austin, Texas.";
       } else {
         titleEl.textContent = "Explore All Properties";
         crumbEl.textContent = "All Properties";
-        subEl.textContent = "Filter sample listings by location, transaction type, property category, price range, bedrooms, and bathrooms.";
+        subEl.textContent = "Filter Austin, Texas listings by city, neighborhood, ZIP code, property type, price range, bedrooms, and bathrooms.";
       }
 
       const filtered = getFilteredProperties();
@@ -4267,7 +4580,7 @@
       grid.classList.toggle("list-view", state.viewMode === "list");
 
       const countEl = document.getElementById("results-count");
-      countEl.innerHTML = `Showing <strong class="tabular">${visible.length}</strong> of <strong class="tabular">${filtered.length}</strong> sample ${filtered.length === 1 ? "property" : "properties"}`;
+      countEl.innerHTML = `Showing <strong class="tabular">${visible.length}</strong> of <strong class="tabular">${filtered.length}</strong> ${filtered.length === 1 ? "property" : "properties"}`;
 
       if (filtered.length === 0) {
         grid.innerHTML = "";
@@ -4328,7 +4641,7 @@
 
       document.getElementById("detail-breadcrumb").textContent = p.title;
       document.getElementById("detail-title").textContent = p.title;
-      document.getElementById("detail-location").textContent = p.location;
+      document.getElementById("detail-location").textContent = `${p.address}, ${p.location}`;
       document.getElementById("detail-price").textContent = p.priceLabel;
       document.getElementById("detail-description").textContent = p.description;
 
@@ -4336,13 +4649,13 @@
       const badgeText = p.mode === "sale" ? "For Sale" : "For Rent";
       document.getElementById("detail-badges").innerHTML = `
         <span class="badge ${badgeClass}">${badgeText}</span>
-        <span class="badge badge-sample">Sample Listing</span>
       `;
 
       document.getElementById("detail-specs-bar").innerHTML = `
         <div class="detail-spec"><span class="detail-spec-label">Bedrooms</span><span class="detail-spec-val tabular">${p.beds}</span></div>
         <div class="detail-spec"><span class="detail-spec-label">Bathrooms</span><span class="detail-spec-val tabular">${p.baths}</span></div>
-        <div class="detail-spec"><span class="detail-spec-label">Floor Size</span><span class="detail-spec-val tabular">${p.size} sqm</span></div>
+        <div class="detail-spec"><span class="detail-spec-label">Square Feet</span><span class="detail-spec-val tabular">${p.size.toLocaleString("en-US")} sq ft</span></div>
+        <div class="detail-spec"><span class="detail-spec-label">Garage</span><span class="detail-spec-val">${escapeHtml(p.garage)}</span></div>
         <div class="detail-spec"><span class="detail-spec-label">Property Type</span><span class="detail-spec-val">${escapeHtml(p.type)}</span></div>
       `;
 
@@ -4516,7 +4829,7 @@
     }
 
     /* ---------------------------------------------------------------------
-       Favourite Toggle
+       Favorite Toggle
        --------------------------------------------------------------------- */
     function toggleFavourite(id) {
       const p = PROPERTIES.find((x) => x.id === id);
@@ -4711,16 +5024,16 @@
         const kind = modalTrigger.getAttribute("data-modal");
         if (kind === "privacy") {
           openInfoModal(
-            "Privacy Policy (Sample Notice)",
-            `<p>This Havenmark Estates website is a static demonstration template with no backend server, database, or analytics tracking configured.</p>
-             <p>Form entries submitted on this demo validate in your browser and show an on-screen confirmation only; nothing is sent or stored remotely. Saved favourite properties are stored locally in your browser via <code>localStorage</code> so you can revisit them during your session.</p>
+            "Privacy Policy (Preview Notice)",
+            `<p>This Havenmark Estates website is a static presentation template with no backend server, database, or analytics tracking configured.</p>
+             <p>Form entries submitted here validate in your browser and show an on-screen preview only; nothing is sent or stored remotely. Saved favorite properties are stored locally in your browser via <code>localStorage</code> so you can revisit them during your session.</p>
              <p>Before launching a live agency site, replace this notice with your legal privacy policy.</p>`
           );
         } else {
           openInfoModal(
-            "Terms of Service (Sample Notice)",
-            `<p>All property listings, prices, specifications, and testimonials displayed on this website are fictional sample examples created for demonstration purposes.</p>
-             <p>Viewing requests and enquiry forms do not constitute confirmed appointments, offers, or binding real estate agreements. Replace this notice with your official terms before live publication.</p>`
+            "Terms of Service (Preview Notice)",
+            `<p>All property listings, prices, specifications, and testimonials displayed on this website are illustrative examples created for presentation purposes.</p>
+             <p>Tour requests and inquiry forms do not constitute confirmed appointments, offers, or binding real estate agreements. Replace this notice with your official terms before live publication.</p>`
           );
         }
       }
@@ -4754,11 +5067,15 @@
       e.preventDefault();
       state.filters.location = document.getElementById("hs-location").value;
       state.filters.type = document.getElementById("hs-type").value;
-      state.filters.mode = document.getElementById("hs-mode").value;
       state.filters.budget = document.getElementById("hs-budget").value;
+      state.filters.beds = Number(document.getElementById("hs-beds").value);
+      state.filters.baths = Number(document.getElementById("hs-baths").value);
+      state.filters.mode = state.filters.budget.startsWith("rent-")
+        ? "rent"
+        : state.filters.budget.startsWith("buy-")
+          ? "sale"
+          : "all";
       state.filters.category = "all";
-      state.filters.beds = 0;
-      state.filters.baths = 0;
       state.filters.savedOnly = false;
       navigate("listings");
     });
@@ -4837,16 +5154,16 @@
 
       if (!isValidEmail(email) || area.length < 2) {
         feedback.className = "alerts-feedback show err";
-        feedback.textContent = "Please enter a valid email address and preferred area (e.g. Ikoyi).";
+        feedback.textContent = "Please enter a valid email address and preferred area or ZIP code (e.g. Westlake Hills or 78704).";
         return;
       }
 
       feedback.className = "alerts-feedback show ok";
-      feedback.textContent = `Demo confirmation for ${area}: alerts preview acknowledged for ${email}. No email was stored or sent.`;
+      feedback.textContent = `Preview only — your alert preference for ${area} (${email}) passed validation. No backend is connected, so nothing was stored or emailed.`;
       e.target.reset();
     });
 
-    // Enquiry Form (Property Detail Sticky Panel)
+    // Inquiry Form (Property Detail Sticky Panel)
     document.getElementById("enquiry-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const ok = validateForm(
@@ -4869,7 +5186,7 @@
       const method = document.getElementById("enq-method").value;
       e.target.style.display = "none";
       document.getElementById("enq-success-text").textContent =
-        `Thank you, ${name}. Your demonstration enquiry regarding "${prop}" (preferred contact: ${method}) passed validation. Because this is a static demo website, nothing has been transmitted or stored.`;
+        `Thank you, ${name}. Your inquiry regarding "${prop}" (preferred contact: ${method}) passed validation. No backend is connected, so nothing has been transmitted or stored.`;
       document.getElementById("enq-success").classList.add("show");
     });
 
@@ -4909,7 +5226,7 @@
       const slot = document.getElementById("vr-slot").value;
       e.target.style.display = "none";
       document.getElementById("view-success-text").textContent =
-        `Thank you, ${name}. Your viewing request for "${prop}" on ${date} (${slot}) has been recorded for demonstration only. This is not a confirmed booking, and no data was sent or saved.`;
+        `Thank you, ${name}. Your viewing request preview for "${prop}" on ${date} (${slot}) passed validation. No backend is connected, so nothing was booked, sent, or saved.`;
       document.getElementById("view-success").classList.add("show");
     });
 
